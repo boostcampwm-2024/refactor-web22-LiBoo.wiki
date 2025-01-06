@@ -3,7 +3,8 @@
 # 리팩토링 목표
 
 # 기본 일정
-![그림1](https://github.com/user-attachments/assets/344ba2aa-44d2-4d5f-b8d1-3b97413b022b)
+![일정](https://github.com/user-attachments/assets/20272b1c-e59f-4226-93f7-50bd393ef0a6)
+
 
 
 
