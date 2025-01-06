@@ -4,5 +4,5 @@
 - [🌵 노션](https://gominzip.notion.site/TEAM-127673f3719e803faf63c70322560d3b?pvs=4)
 
 # 주간 계획
-- [🗓️ 전체 계획](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [📌 전체 계획](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/%EC%A0%84%EC%B2%B4-%EA%B3%84%ED%9A%8D)
 - [🗓️ week1](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
