@@ -3,6 +3,9 @@
 # 리팩토링 목표
 
 # 기본 일정
+![그림1](https://github.com/user-attachments/assets/344ba2aa-44d2-4d5f-b8d1-3b97413b022b)
+
+
 
 # 그라운드 룰
 ## 팀 문화
