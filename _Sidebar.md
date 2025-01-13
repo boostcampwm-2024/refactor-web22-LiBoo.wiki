@@ -8,4 +8,4 @@
 - [🗓️ week1](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 # Mentoring
-- [🗓️ 01/13 멘토링]()
+- [📁 01/13 멘토링]()
