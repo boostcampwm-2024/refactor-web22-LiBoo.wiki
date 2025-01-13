@@ -6,6 +6,7 @@
 # Plan
 - [📌 전체 계획](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/%EC%A0%84%EC%B2%B4-%EA%B3%84%ED%9A%8D)
 - [🗓️ week1](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
+- [🗓️ week2](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D)
 
 # Mentoring
 - [📁 01/13 멘토링](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/0113-%EB%A9%98%ED%86%A0%EB%A7%81)
