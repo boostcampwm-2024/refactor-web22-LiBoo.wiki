@@ -12,4 +12,4 @@
 - [📁 01/13 멘토링](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/0113-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 # Release Note
-- [🔧 2주차 릴리즈노트](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/0113-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [🔧 2주차 릴리즈노트](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A6%B4%EB%A6%AC%EC%A6%88%EB%85%B8%ED%8A%B8)
