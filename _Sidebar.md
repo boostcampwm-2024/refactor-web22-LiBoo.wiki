@@ -10,3 +10,6 @@
 
 # Mentoring
 - [📁 01/13 멘토링](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/0113-%EB%A9%98%ED%86%A0%EB%A7%81)
+
+# Release Note
+- [🔧 2주차 릴리즈노트](https://github.com/boostcampwm-2024/refactor-web22-LiBoo/wiki/0113-%EB%A9%98%ED%86%A0%EB%A7%81)
